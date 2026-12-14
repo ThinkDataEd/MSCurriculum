@@ -1,74 +1,110 @@
-#Unit 2, Section 3: What Are the Chances That You Are Stressing or Chilling?
-Instructional Days: 8
+#Unit 2, Section 3: Animal Associations
 
-##<p style="background: black; color: white; text-align: center;">**Enduring Understandings**</p>
-Permutations of data provide a model that shows us how the world behaves if chance is the only reason
-for differences between groups or for associations between variables. If our actual observation is a rare
-permutation, this suggests that chance is not a good explanation for the difference or association. On the
-other hand, if the actual observation is a common permutation, this suggests that chance may be a valid
-explanation. Differences between permuted data and actual data suggest that the chance model can be
-rejected and there is a dependent relationship between two variables.
+**<h1>Section 3: Animal Associations</h1>**
 
-##<p style="background: black; color: white; text-align: center;">**Engagement**</p>
-Students will read the Huffington Post article titled *Don’t Take My Stress Away* to set the stage for the
-Stress/Chill Campaign. High school students who expected, and wanted, to feel stressed out by school
-wrote this article. The article is found at:<br>
-[http://www.huffingtonpost.com/jack-cahn/dont-take-my-stress-away_b_2090203.html](http://www.huffingtonpost.com/jack-cahn/dont-take-my-stress-away_b_2090203.html "http://www.huffingtonpost.com/jack-cahn/dont-take-my-stress-away_b_2090203.html"){:target="_blank"}
+##<p style="background: #00869b; color: white; text-align: left; padding: 10px;">**Overarching Themes**</p>
 
-##<p style="background: black; color: white; text-align: center;">**Learning Objectives**</p>
-<ins>*Statistical/Mathematical:*</ins>
+This section...
 
-S-IC 2: Decide if a specified model is consistent with results from a given data-generating process, e.g.,
-using simulation.
+##<p style="background: #00869b; color: white; text-align: left; padding: 10px;">**Daily Overview**</p>
 
-S-IC 6: Evaluate reports based on data.
-
-<ins>*Data Science:*</ins>
-
-Understand that a chance model serves as an indicator of whether or not associations in the actual data
-are due to chance (understand why a plot might appear to have a trend, but may actually be the result of
-randomness). Understand that simulations provide a way of comparing expected chance outcomes to
-real outcomes in order to determine if a model and actual data appear consistent. Learn about merging
-datasets by understanding the structure of both datasets and the logic of the way they will be combined.
-
-<ins>*Applied Computational Thinking using RStudio:*</ins>
-
-• Permutations of data, determining if actual data is similar to permuted data.
-
-• Merge multiple data sets together based on a common variable.
-
-• Create permutations using a merged dataset.
-
-<ins>*Real-World Connections:*</ins>
-
-In media, citizens read about results and scientific studies in which treatments are applied. In real life, one
-can ask the question: Does this happen by chance? Understanding chance helps us interpret media
-reports of scientific and medical findings.
-
-##<p style="background: black; color: white; text-align: center;">**Language Objectives**</p>
-1. Students will engage in partner and whole group discussions to express their understanding of chance occurrences and their probabilities.
-
-2. Students will use complex sentences to write informative short reports that use data science concepts and skills.
-
-3. Students will write informative reports that use graphical representations and numerical summaries.
-
-##<p style="background: black; color: white; text-align: center;">**Data File or Data Collection Method**</p>
-<ins>*Data Files:*</ins>
-
-1. Students’ *Personality Color* survey: ```data(colors)```
-
-2. Students’ *Stress/Chill* campaign data
-
-3. Titanic: ```data(titanic)```
-
-4. Horror Movie: ```data(slasher)```
-
-<ins>*Data Collection Method:*</ins>
-
-**Stress/Chill Participatory Sensing Campaign:** Students will monitor how they feel at different
-times of the day – whether they are “stressing” or “chilling”. Along with how they feel, they will
-make observations regarding other factors, such as being alone or with others, what they are
-doing at that moment, and why they are doing that activity.
-
-##<p style="background: black; color: white; text-align: center;">**Legend for Activity Icons**</p>
-![legend](../img/legend.png)
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
+.tg .tg-88nc{font-weight:inherit;font-style:italic;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px}
+.tg .tg-yj5y{font-weight: bold; border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px}
+.tg .tg-7btt{font-weight:bold;border-color:black;background-color:#e59b24;color:white;text-align:left;vertical-align:top; padding:10px 10px;font-size:15px}
+.tg .tg-y698{border-color:inherit;text-align:left;vertical-align:top;padding:5px;font-size:13px}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-7btt" syle="width: 24%;">Lesson Title</th>
+    <th class="tg-7btt" style="width: 21%;">Vocabulary</th>
+    <th class="tg-7btt" style="width:25%;" >Lesson Activities</th>
+    <th class="tg-7btt" style="width:30%;">GAISE Level B Guidelines</th>
+  </tr>
+  <tr>
+    <td class="tg-yj5y"><a href="../../unit1/lesson12">Lesson 12: </a><br>The Average Bear</td>
+    <td class="tg-88nc">summary data</td>
+    <td class="tg-y698"><ul><li>...</li>
+    <li>...</li>
+    <li>...</li></ul></td>
+    <td class="tg-y698"><ul><li>B...</li>
+    <li>B...</li></ul> </td>
+  </tr>
+  <tr>
+    <td class="tg-yj5y"><a href="../../unit1/lesson13">Lesson 13: </a><br>Just the Facts</td>
+    <td class="tg-88nc">primary source <br> secondary source <br> data collection protocol</td>
+    <td class="tg-y698"><ul><li>..</li>
+    <li>...</li>
+    <li>...</li></ul></td>
+    <td class="tg-y698"><ul><li>B...</li>
+    <li>B...</li>
+    <li>B...</li></ul></td>
+  </tr>
+  <tr>
+    <td class="tg-yj5y"><a href="../../unit1/lesson14">Lesson 14: </a><br>Fact Check</td>
+    <td class="tg-88nc">data quality <br> data verification <br> crowdsourced data <br> data documentation</td>
+    <td class="tg-y698"><ul><li>...</li>
+    <li>...</li>
+    <li>...</li></ul></td>
+    <td class="tg-y698"><ul><li>B...</li>
+    <li>B...</li></ul></td>
+  </tr>
+  <tr>
+    <td class="tg-yj5y"><a href="../../unit1/lesson15">Lesson 15: </a><br>How Are the Categories Spread Out?</td>
+    <td class="tg-88nc">frequency <br> frequency table <br> relative frequency <br> percent <br> proportion <br> distribution <br> tally</td>
+    <td class="tg-y698"><ul><li>...</li>
+    <li>...</li></ul></td>
+    <td class="tg-y698"><ul><li>B...</li>
+    <li>B...</li></ul></td>
+  </tr>
+  <tr>
+    <td class="tg-yj5y"><a href="../../unit1/lesson16">Lesson 16: </a><br>Two Variables at Once</td>
+    <td class="tg-88nc">two-way frequency table <br> joining frequency <br> marginal frequency <br> row variable <br> column variable <br> grand total</td>
+    <td class="tg-y698"><ul><li>...</li>
+    <li>...</li>
+    <li>...</li></ul></td>
+    <td class="tg-y698"><ul><li>B...</li>
+    <li>B...</li></ul></td>
+  </tr>
+  <tr>
+    <td class="tg-yj5y"><a href="../../unit1/lesson17">Lesson 17: </a><br>Percents Tell the Story</td>
+    <td class="tg-88nc">conditional relative frequency <br> row percent <br> column percent <br> total percent <br> association</td>
+    <td class="tg-y698"><ul><li>...</li>
+    <li>...</li>
+    <li>...</li></ul></td>
+    <td class="tg-y698"><ul><li>B...</li>
+    <li>B...</li></ul></td>
+  </tr>
+  <tr>
+    <td class="tg-yj5y"><a href="../../unit1/lesson18">Lesson 18: </a><br>From Hand to Tool</td>
+    <td class="tg-y698">n/a</td>
+    <td class="tg-y698"><ul><li>...</li> 
+    <li>...</li></ul></td>
+    <td class="tg-y698"><ul><li>B...</li>
+    <li>B...</li></ul></td>
+  </tr>
+  <tr>
+    <td class="tg-yj5y"><a href="../../unit1/lesson16">Lesson 19: </a><br>Does the Data Tell a Story?</td>
+    <td class="tg-88nc">association</td>
+    <td class="tg-y698"><ul><li>...</li>
+    <li>...</li>
+    <li>...</li></ul></td>
+    <td class="tg-y698"><ul><li>B...</li>
+    <li>B...</li></ul></td>
+  </tr>
+  <tr>
+    <td class="tg-yj5y"><a href="../../unit1/progresscheck3">Progress Check 3: </a><br>?</td>
+    <td class="tg-88nc">n/a</td>
+    <td class="tg-y698"><ul><li>Investigative Task 1: </li> 
+    <li>Investigative Task 2: </li>
+    <li>Investigative Task 3: </li>
+    <li>Investigative Task 4: </li></ul></td>
+    <td class="tg-y698"><ul><li>B...</li> 
+    <li>B...</li>
+    <li>B...</li></ul></td>
+  </tr>
+  
+</table>
