@@ -38,7 +38,7 @@ extra_css:
 
 nav:
     - Home: index.md
-    - Unit1:
+    - 'Unit 1: The Case of the Candy Culprit':
         - Table of Contents: unit1/overview.md
         - 'Section 1': 
             - 'Setting the Stage':    unit1/section1.md
@@ -69,8 +69,8 @@ nav:
             - 'Progress Check 3: Can You Interpret Evidence?' : unit1/progresscheck3.md
         - 'Additional Performance Task (OPTIONAL)':
             - 'Unit 1 Investigative Report: Solving Your Own Case': unit1/end.md
-    - Unit2:
-        - Daily Overview: unit2/overview.md
+    - 'Unit 2: The Case of the Variable Verdict':
+        - Table of Contents: unit2/overview.md
         - 'Section 1': 
             - 'Compare-a-Chutes':    unit2/section1.md
             - 'Lesson 1: Compair-a-Chutes' : unit2/lesson1.md
@@ -78,26 +78,27 @@ nav:
             - 'Lesson 3: Compare-a-Chutes' : unit2/lesson3.md
             - 'Lesson 4: The Board Meeting' : unit2/lesson4.md
             - 'Progress Check 1: Can You Weigh the Evidence?' : unit2/progresscheck1.md
-        #- 'Warning Signs': 
-            #- 'Section Name':    unit2/section2.md
-            #- 'Lesson 5: Reaching Higher' : unit2/lesson5.md
-            #- 'Lesson 6: Two Measurements One Story' : unit2/lesson6.md
-            #- 'Lesson 7: Describing Patterns in Scatterplots' : unit2/lesson7.md
-            #- 'Lesson 8: Warning Signs' : unit2/lesson8.md
-            #- 'Lesson 9: The Point of No Return' : unit2/lesson9.md
-            #- 'Lesson 10: Off the Charts' : unit2/lesson10.md
-            #- 'Progress Check 2: ' : unit2/progresscheck2.md
-       # - 'Section 3':
-           # - 'Animal Associations':    unit2/section3.md  
-            #- 'Lesson 11: The Average Bear' : unit2/lesson11.md
-            #- 'Lesson 12: Just the Facts' : unit2/lesson12.md
-            #- 'Lesson 13: Fact Check' : unit2/lesson13.md
-            #- 'Lesson 14: How Are the Categories Spread Out?' : unit2/lesson14.md
-            #- 'Lesson 15: Two Variables at Once' : unit2/lesson15.md
-            #- 'Lesson 16: Percents Tell the Story' : unit2/lesson16.md
-            #- 'Lesson 17: From Hand to Tool' : unit2/lesson17.md
-            #- 'Lesson 18: Does the Data Tell a Story?' : unit2/lesson18.md
-            #- 'Progress Check 3: ' : unit2/progresscheck3.md
+        - 'Section 2': 
+            - 'Warning Signs':    unit2/section2.md
+            - 'Lesson 5: The Mystery Shoe Print' : unit2/lesson5.md
+            - 'Lesson 6: Scatter the Evidence' : unit2/lesson6.md
+            - 'Lesson 7: Describing Patterns in Scatter plots' : unit2/lesson7.md
+            - 'Lesson 8: Drawing the Line' : unit2/lesson8.md
+            - 'Lesson 9: Warning Signs' : unit2/lesson9.md
+            - 'Lesson 10: The Point of No Return' : unit2/lesson10.md
+            - 'Lesson 11: Off the Charts' : unit2/lesson11.md
+            - 'Progress Check 2: ' : unit2/progresscheck2.md
+        - 'Section 3':
+            - 'Animal Associations':    unit2/section3.md  
+            - 'Lesson 12: The Average Bear' : unit2/lesson12.md
+            - 'Lesson 13: Just the Facts' : unit2/lesson13.md
+            - 'Lesson 14: Fact Check' : unit2/lesson14.md
+            - 'Lesson 15: How Are the Categories Spread Out?' : unit2/lesson15.md
+            - 'Lesson 16: Two Variables at Once' : unit2/lesson16.md
+            - 'Lesson 17: Percents Tell the Story' : unit2/lesson17.md
+            - 'Lesson 18: From Hand to Tool' : unit2/lesson18.md
+            - 'Lesson 19: Does the Data Tell a Story?' : unit2/lesson19.md
+            - 'Progress Check 3: ' : unit2/progresscheck3.md
        # - 'Unit 2 Final Mission':
             #- 'mission' : unit2/end.md
 
