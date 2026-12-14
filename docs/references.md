@@ -4,7 +4,7 @@
 
 **Unit 1**
 
-- [Lesson 1](../unit1/lesson1.md) Permission to use the "What Is Data?" video granted by *Western Digital Coorporation*; video originally uploaded to YouTube on June 22, 2018.
+- [Lesson 1](../unit1/lesson1) Permission to use the "What Is Data?" video granted by *Western Digital Coorporation*; video originally uploaded to YouTube on June 22, 2018.
 
 - [Lesson 3](../unit1/lesson3.md) and [Lesson 4](../unit1/lesson4.md) are inspired by [Pip Arnold's Data Cards lessons](https://new.censusatschool.org.nz/resource/data-cards/ "https://new.censusatschool.org.nz/resource/data-cards/"){:target="_blank"}
 
