@@ -27,57 +27,57 @@
     <td class="tg-aw21">Page</td>
   </tr>
   <tr>
-    <td class="tg-km2t" colspan="3"><a href="../unit1/overview">Table of Contents</a></td>
+    <td class="tg-km2t" colspan="3"><a href="../overview">Table of Contents</a></td>
     <td class="tg-km2t"></td>
     <td class="tg-km2t"></td>
-    <td class="tg-aw21"><a href="../unit1/overview">2</a></td>
+    <td class="tg-aw21"><a href="../overview">2</a></td>
   </tr>
   <tr>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m" colspan="2">Section 1: <a href="../unit2/section1">Compare-a-Chutes</a></td>
+    <td class="tg-zv4m" colspan="2">Section 1: <a href="../section1">Compare-a-Chutes</a></td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-aw21"><a href="../unit2/section1">3</a></td>
-  </tr>
-  <tr>
-    <td class="tg-zv4m"></td>
-    <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 1: <a href="../unit2/lesson1">Compair-a-Chutes</a></td>
-    <td class="tg-zv4m"></td>
-    <td class="tg-zv4m"></td>
-    <td class="tg-8jgo"><a href="../unit2/lesson1">4</a></td>
+    <td class="tg-aw21"><a href="../section1">3</a></td>
   </tr>
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 2: <a href="../unit2/lesson2">Construct-a-Chute</a></td>
+    <td class="tg-zv4m">Lesson 1: <a href="../lesson1">Compair-a-Chutes</a></td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-8jgo"><a href="../unit2/lesson2">10</a></td>
+    <td class="tg-8jgo"><a href="../lesson1">4</a></td>
   </tr>
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 3: <a href="../unit2/lesson3">Compare-a-Chutes</a></td>
+    <td class="tg-zv4m">Lesson 2: <a href="../lesson2">Construct-a-Chute</a></td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-8jgo"><a href="../unit2/lesson3">18</a></td>
+    <td class="tg-8jgo"><a href="../lesson2">10</a></td>
   </tr>
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 4: <a href="../unit2/lesson4">The Board Meeting</a></td>
+    <td class="tg-zv4m">Lesson 3: <a href="../lesson3">Compare-a-Chutes</a></td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-8jgo"><a href="../unit2/lesson4">28</a></td>
+    <td class="tg-8jgo"><a href="../lesson3">18</a></td>
   </tr>
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Progress Check 1: <a href="../unit2/progresscheck1">Can You Weigh the Evidence?</a></td>
+    <td class="tg-zv4m">Lesson 4: <a href="../lesson4">The Board Meeting</a></td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-8jgo"><a href="../unit2/progresscheck1">57</a></td>
+    <td class="tg-8jgo"><a href="../lesson4">28</a></td>
+  </tr>
+  <tr>
+    <td class="tg-zv4m"></td>
+    <td class="tg-zv4m"></td>
+    <td class="tg-zv4m">Progress Check 1: <a href="../progresscheck1">Can You Weigh the Evidence?</a></td>
+    <td class="tg-zv4m"></td>
+    <td class="tg-zv4m"></td>
+    <td class="tg-8jgo"><a href="../progresscheck1">57</a></td>
   </tr>
   <tr>
     <td class="tg-zv4m"></td>
@@ -89,7 +89,7 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 5: Reaching Higher</td>
+    <td class="tg-zv4m">Lesson 5: The Mystery Shoe Print</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">32</td>
@@ -97,7 +97,7 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 6: Two Measurements One Story</td>
+    <td class="tg-zv4m">Lesson 6: Scatter the Evidence</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">40</td>
@@ -105,7 +105,15 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 7: Describing Patterns in Scatterplots</td>
+    <td class="tg-zv4m">Lesson 7: Describing Patterns in Scatter plots</td>
+    <td class="tg-zv4m"></td>
+    <td class="tg-zv4m"></td>
+    <td class="tg-8jgo">32</td>
+  </tr>
+  <tr>
+    <td class="tg-zv4m"></td>
+    <td class="tg-zv4m"></td>
+    <td class="tg-zv4m">Lesson 8: Drawing the Line</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">50</td>
@@ -113,7 +121,7 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 8: Warning Signs</td>
+    <td class="tg-zv4m">Lesson 9: Warning Signs</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">60</td>
@@ -121,7 +129,7 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 9: The Point of No Return</td>
+    <td class="tg-zv4m">Lesson 10: The Point of No Return</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">66</td>
@@ -129,7 +137,7 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 10: Off the Charts</td>
+    <td class="tg-zv4m">Lesson 11: Off the Charts</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">74</td>
@@ -152,7 +160,7 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 11: The Average Bear</td>
+    <td class="tg-zv4m">Lesson 12: The Average Bear</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">80</td>
@@ -160,7 +168,7 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 12: Just the Facts</td>
+    <td class="tg-zv4m">Lesson 13: Just the Facts</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">89</td>
@@ -168,7 +176,7 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 13: Fact Check</td>
+    <td class="tg-zv4m">Lesson 14: Fact Check</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">103</td>
@@ -176,7 +184,7 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 14: How Are the Categories Spread Out?</td>
+    <td class="tg-zv4m">Lesson 15: How Are the Categories Spread Out?</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">113</td>
@@ -184,7 +192,7 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 15: Two Variables at Once</td>
+    <td class="tg-zv4m">Lesson 16: Two Variables at Once</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">124</td>
@@ -192,7 +200,7 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 16: Percents Tell the Story</td>
+    <td class="tg-zv4m">Lesson 17: Percents Tell the Story</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">130</td>
@@ -200,7 +208,7 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 17: From Hand to Tool</td>
+    <td class="tg-zv4m">Lesson 18: From Hand to Tool</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">141</td>
@@ -208,7 +216,7 @@
   <tr>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
-    <td class="tg-zv4m">Lesson 18: Does the Data Tell a Story?</td>
+    <td class="tg-zv4m">Lesson 19: Does the Data Tell a Story?</td>
     <td class="tg-zv4m"></td>
     <td class="tg-zv4m"></td>
     <td class="tg-8jgo">149</td>
@@ -227,17 +235,6 @@
     <td class="tg-zv4m"></td>
     <td class="tg-aw21">155</td>
   </tr>
-  <tr>
-    <td class="tg-km2t" colspan="3">References</td>
-    <td class="tg-zv4m"></td>
-    <td class="tg-zv4m"></td>
-    <td class="tg-8jgo">160</td>
-  </tr>
-  <tr>
-    <td class="tg-km2t" colspan="3">Instructional Strategies</td>
-    <td class="tg-zv4m"></td>
-    <td class="tg-zv4m"></td>
-    <td class="tg-8jgo">161</td>
-  </tr>
+
 
 </table>
