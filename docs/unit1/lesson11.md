@@ -95,10 +95,10 @@ Students will be able to define a histogram and explain its purpose for summariz
     .te .te-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .te .te-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="te" style="width:75%;margin:0 auto;">
+    <table class="te" style="width:85%;margin:0 auto;">
     <tr>
     <th class="te-88im" style="width:15%;"><img src="../../img/Enrichment_orange.png"/></th>
-    <th class="te-88nc" style="width:65%;"><b>Enrichment or Extension:<br>
+    <th class="te-88nc" style="width:65%;"><b>ENRICHMENT or EXTENSION:<br>
     <i>Allow students to choose their bin widths</i></b><br> 
     Instead of requiring students to use a bin width of 2, leave the task open-ended and allow them to choose their own size. This will likely show different shapes in their histograms</th>
     </tr>
@@ -141,7 +141,7 @@ Students will be able to define a histogram and explain its purpose for summariz
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
@@ -171,7 +171,7 @@ Students will be able to define a histogram and explain its purpose for summariz
         100. We can adjust our bin width by typing a different value into the text box. Students can test out a few values to see how the plot changes. The example below has a bin width of 1.
         <center><img src="../../img/u1_l11_12cii.png" style="width:35vw;height:auto;" alt="bin width 1"/></center>
 
-        <style type="text/css">
+    <style type="text/css">
         .te  {border-collapse:collapse;border-spacing:0;background-color:#fddbc7;border:4px dotted #ee7733;}
         .te td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .te th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:none;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
@@ -181,7 +181,7 @@ Students will be able to define a histogram and explain its purpose for summariz
         <table class="te" style="width:85%;margin:0 auto;">
         <tr>
         <th class="te-88im" style="width:15%;"><img src="../../img/Enrichment_orange.png"/></th>
-        <th class="te-88nc" style="width:65%;"><b>Enrichment or Extension:<br>
+        <th class="te-88nc" style="width:65%;"><b>ENRICHMENT or EXTENSION:<br>
         <i>Exploring bin widths in CODAP</i></b><br> 
         Have students create two additional histograms of the `Age` variable using a bin width of 30 and a bin width of 55. <br>
         <img src="../../img/u1_l11_12_ee.png" style="width:50vw;height:auto;" alt="two histograms of bin width 30 and 55"/>
@@ -189,7 +189,7 @@ Students will be able to define a histogram and explain its purpose for summariz
         <li>When the bin width is set to 30, the data is split into just 2 bars (one bar for when 10 &le; `Age` &lt; 40 and another for 40 &le; `Age` &lt; 70). The bars are very wide, so we cannot really see any patterns or variability in the data other than more suspects are less than 40 years old.</li>
         <li>When the bin width is set to 55, the data merges into just one bar since the range of `Age` is 51 years (minimum is 11 and maximum is 60). We can no longer see any patterns or variability in the data.</li></ul></th>
         </tr>
-        </table>
+        </table><br>
 
     <b><i><span style="font-size: 18px";>Part 3: Introducing a New Clue and Discussing Hidden Meanings</span></b></i>
 
@@ -222,7 +222,7 @@ Students will be able to define a histogram and explain its purpose for summariz
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
