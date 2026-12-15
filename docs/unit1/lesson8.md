@@ -49,22 +49,22 @@ Students will be able to identify the appropriate plot types (bar graphs, pictog
 
     <div align="right"><iframe src="https://docs.google.com/viewerng/viewer?url=https://mscurriculum.thinkdataed.org/MSDS_Curriculum/2_MSDS_LMRs/MSDS_LMR_Unit_1/LMR_U1_L08_A.pdf&embedded=true" style=" width:420px;height:400px;" frameborder="0"></iframe><br>[LMR_U1_L08_A](../MSDS_Curriculum/2_MSDS_LMRs/MSDS_LMR_Unit_1/LMR_U1_L08_A.pdf)</div>
 
-<style type="text/css">
-.ta  {border-collapse:collapse;border-spacing:0;background-color:#cceeff;border-style:dotted;}
-.ta td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-.ta th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-.ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
-.ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
-</style>
-<table class="ta" style="width:75%;margin:0 auto;">
-  <tr>
+    <style type="text/css">
+    .ta  {border-collapse:collapse;border-spacing:0;background-color:#cceeff;border-style:dotted;}
+    .ta td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
+    .ta th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
+    .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
+    .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
+    </style>
+    <table class="ta" style="width:85%;margin:0 auto;">
+    <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
-</th>
+    </th>
     <th class="ta-88nc" style="width:65%;"><b>ADDITIONAL SUPPORT:<br>
     <i>Vocabulary Labels for Diverse Learners</i></b><br> 
     For students who are unfamiliar or uncomfortable with plots, consider displaying the name of the plot type on each poster. If additional support is needed, consider adding a small card with a one-sentence definition or key feature of each type of graph (ex. “A histogram groups numbers into bins or intervals.”)</th>
-  </tr>
-</table>
+    </tr>
+    </table>
 
 <center><h3>Opening</h3></center>
 
@@ -137,7 +137,7 @@ Students will be able to identify the appropriate plot types (bar graphs, pictog
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
@@ -149,7 +149,7 @@ Students will be able to identify the appropriate plot types (bar graphs, pictog
     <li>What did you guess for the type of variable at Station [X]?</li>
     <li>What statistical question did you come up with?</li></ul></th>
     </tr>
-    </table>
+    </table><br>
 
     <b><i><span style="font-size: 18px";>Part 2: The Big Reveal</span></b></i>
 
