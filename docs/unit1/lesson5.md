@@ -57,14 +57,14 @@ Students will be able to transfer unstructured data into a structured data table
 
     100. What might this mean for our investigation? <span style="color:grey">***Sample answer: The culprit could be a student, or a staff member trying to throw us off the trail by mentioning a student-specific data point.***</span> 
 
-        <style type="text/css">
+    <style type="text/css">
         .ta  {border-collapse:collapse;border-spacing:0;background-color:#cceeff;border:4px dotted #0077bb;}
         .ta td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .ta th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
         .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
         </style>
-        <table class="ta" style="width:75%;margin:0 auto;">
+        <table class="ta" style="width:85%;margin:0 auto;">
         <tr>
         <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/></th>
         <th class="ta-88nc" style="width:65%;"><b>ADDITIONAL SUPPORT:<br><i>Prompting Question for Diverse Learners</i></b><br> 
@@ -284,10 +284,10 @@ Students will be able to transfer unstructured data into a structured data table
         .te .te-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
         .te .te-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
         </style>
-        <table class="te" style="width:75%;margin:0 auto;">
+        <table class="te" style="width:85%;margin:0 auto;">
         <tr>
         <th class="te-88im" style="width:15%;"><img src="../../img/Enrichment_orange.png"/></th>
-        <th class="te-88nc" style="width:65%;"><b>Enrichment or Extension:<br><i>Common Guidelines for Assigning Variable Names in Datasets</i></b><br> 
+        <th class="te-88nc" style="width:65%;"><b>ENRICHMENT or EXTENSION:<br><i>Common Guidelines for Assigning Variable Names in Datasets</i></b><br> 
         <ul>
         <li>Avoid using spaces. Instead, use an underscore symbol (`_`) or mixed-case capitals. <br>
         AVOID: `Student Name`, `student name` <br>
@@ -409,14 +409,14 @@ Students will be able to transfer unstructured data into a structured data table
 
             100. Another way to think about it: we can use words to describe specific characteristics or qualities about something.
 
-        <style type="text/css">
+    <style type="text/css">
         .ta  {border-collapse:collapse;border-spacing:0;background-color:#cceeff;border:4px dotted #0077bb;}
         .ta td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .ta th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
         .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
         </style>
-        <table class="ta" style="width:75%;margin:0 auto;">
+        <table class="ta" style="width:85%;margin:0 auto;">
         <tr>
         <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/></th>
         <th class="ta-88nc" style="width:65%;"><b>ADDITIONAL SUPPORT:<br>
