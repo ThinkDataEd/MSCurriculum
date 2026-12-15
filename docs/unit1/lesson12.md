@@ -77,7 +77,7 @@ Students will be able to identify and describe common shapes of numerical distri
         .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
         .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
         </style>
-        <table class="ta" style="width:75%;margin:0 auto;">
+        <table class="ta" style="width:85%;margin:0 auto;">
         <tr>
         <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
         </th>
@@ -98,17 +98,17 @@ Students will be able to identify and describe common shapes of numerical distri
 
         100. <span style="color:grey">***Example 4: spoons (or more generally, utensils)***</span>
 
-        <style type="text/css">
+    <style type="text/css">
         .te  {border-collapse:collapse;border-spacing:0;background-color:#fddbc7;border:4px dotted #ee7733;}
         .te td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .te th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:none;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .te .te-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
         .te .te-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
         </style>
-        <table class="te" style="width:75%;margin:0 auto;">
+        <table class="te" style="width:85%;margin:0 auto;">
         <tr>
         <th class="te-88im" style="width:15%;"><img src="../../img/Enrichment_orange.png"/></th>
-        <th class="te-88nc" style="width:65%;"><b>Enrichment or Extension:<br>
+        <th class="te-88nc" style="width:65%;"><b>ENRICHMENT or EXTENSION:<br>
         <i>Create a Collage</i></b><br> 
         Have students do a Google image search to create a collage of pictures showing items that are functionally the same, but have different shapes.</th>
         </tr>
@@ -161,7 +161,7 @@ Students will be able to identify and describe common shapes of numerical distri
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
@@ -221,7 +221,7 @@ Students will be able to identify and describe common shapes of numerical distri
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
@@ -262,7 +262,7 @@ Students will be able to identify and describe common shapes of numerical distri
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
