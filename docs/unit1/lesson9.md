@@ -54,22 +54,22 @@ n/a
     - Hand out 1 to 2 strips of the Suspect-Candy Pairs to students as they walk in. <br>
     ***NOTE***: All 30 pairings need to be distributed, so if you have a small class, students may need to take multiple strips. If this is the case, ensure that they are given suspects with the same favorite type of candy.
 
-<style type="text/css">
-.ta  {border-collapse:collapse;border-spacing:0;background-color:#cceeff;border-style:dotted;}
-.ta td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-.ta th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-.ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
-.ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
-</style>
-<table class="ta" style="width:75%;margin:0 auto;">
-  <tr>
+    <style type="text/css">
+    .ta  {border-collapse:collapse;border-spacing:0;background-color:#cceeff;border-style:dotted;}
+    .ta td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
+    .ta th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
+    .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
+    .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
+    </style>
+    <table class="ta" style="width:85%;margin:0 auto;">
+    <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
-</th>
+    </th>
     <th class="ta-88nc" style="width:65%;"><b>ADDITIONAL SUPPORT:<br>
     <i>Color-Coded Strips for Diverse Learners</i></b><br> 
     For students who need a visual cue or for English Language Learners, you can use the color-coded version of the Suspect-Candy Pairs handout (<a href="../MSDS_Curriculum/2_MSDS_LMRs/MSDS_LMR_Unit_1/LMR_U1_L09_A.pdf">LMR_U1_L09_A</a>, page 2).</th>
-  </tr>
-</table>
+    </tr>
+    </table>
 
 <center><h3>Opening</h3></center>
 
@@ -163,7 +163,7 @@ n/a
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
