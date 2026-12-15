@@ -124,7 +124,7 @@ Students will be able to differentiate between statistical questions and survey 
         .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
         .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
         </style>
-        <table class="ta" style="width:75%;margin:0 auto;">
+        <table class="ta" style="width:85%;margin:0 auto;">
         <tr>
         <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/></th>
         <th class="ta-88nc" style="width:65%;"><b>ADDITIONAL SUPPORT:<br>
@@ -161,17 +161,17 @@ Students will be able to differentiate between statistical questions and survey 
 
             100. Statistical questions require collecting data from multiple individuals to answer. 
 
-            <style type="text/css">
+    <style type="text/css">
             .te  {border-collapse:collapse;border-spacing:0;background-color:#fddbc7;border:4px dotted #ee7733;}
             .te td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
             .te th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:none;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
             .te .te-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
             .te .te-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
             </style>
-            <table class="te" style="width:75%;margin:0 auto;">
+            <table class="te" style="width:85%;margin:0 auto;">
             <tr>
             <th class="te-88im" style="width:15%;"><img src="../../img/Enrichment_orange.png"/></th>
-            <th class="te-88nc" style="width:65%;"><b>Enrichment or Extension:<br>
+            <th class="te-88nc" style="width:65%;"><b>ENRICHMENT or EXTENSION:<br>
             <i>Connect to Data Views in CODAP</i></b><br> 
             Ask: Which type of question allows us to consider a single case-card in CODAP? <br>
             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Answer: Survey Questions* <br>
@@ -209,7 +209,7 @@ Students will be able to differentiate between statistical questions and survey 
         .ts .ts-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
         .ts .ts-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
         </style>
-        <table class="ts" style="width:75%;margin:0 auto;">
+        <table class="ts" style="width:85%;margin:0 auto;">
         <tr>
         <th class="ts-88im" style="width:15%;"><img src="../../img/Strategy_yellow.png"/></th>
         <th class="ts-88nc" style="width:65%;"><b>STRATEGY:<br>
@@ -231,14 +231,14 @@ Students will be able to differentiate between statistical questions and survey 
 
     100. For Step 1, challenge each group to generate 2 statistical questions related to our Candy Culprit investigation.
 
-        <style type="text/css">
+    <style type="text/css">
         .ta  {border-collapse:collapse;border-spacing:0;background-color:#cceeff;border:4px dotted #0077bb;}
         .ta td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .ta th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
         .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
         </style>
-        <table class="ta" style="width:75%;margin:0 auto;">
+        <table class="ta" style="width:85%;margin:0 auto;">
         <tr>
         <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/></th>
         <th class="ta-88nc" style="width:65%;"><b>ADDITIONAL SUPPORT:<br>
