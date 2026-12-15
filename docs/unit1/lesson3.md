@@ -193,7 +193,7 @@ Students will take information from photos and organize them into groups by visu
         <table class="te" style="width:75%;margin:0 auto;">
         <tr>
         <th class="te-88im" style="width:15%;"><img src="../../img/Enrichment_orange.png"/></th>
-        <th class="te-88nc" style="width:65%;"><b>Enrichment or Extension:<br><i>Counts Vs. Proportions</i></b><br> 
+        <th class="te-88nc" style="width:65%;"><b>ENRICHMENT or EXTENSION:<br><i>Counts Vs. Proportions</i></b><br> 
         Make a suggestion for students to calculate proportions as well as counts. <br>
         *Example: 7 of the suspects are 7th graders. Since there are 30 total suspects, 7/30 = 0.233, so 23.3% of the suspects are 7th grade students.*</th>
         </tr>
