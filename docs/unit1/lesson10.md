@@ -124,7 +124,7 @@ Students will be able to construct and analyze dot plots of numerical data. They
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
@@ -140,14 +140,14 @@ Students will be able to construct and analyze dot plots of numerical data. They
 
         <center><img src="../../img/u1_l10_12a.png" style="width:50vw;height:auto;" alt="adjust graph window"/></center>
         
-        <style type="text/css">
+    <style type="text/css">
         .ta  {border-collapse:collapse;border-spacing:0;background-color:#cceeff;border-style:dotted;}
         .ta td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .ta th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
         .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
         </style>
-        <table class="ta" style="width:75%;margin:0 auto;">
+        <table class="ta" style="width:85%;margin:0 auto;">
         <tr>
         <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
         </th>
