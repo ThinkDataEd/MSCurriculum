@@ -67,23 +67,23 @@ Students will recognize how extreme values can disproportionately influence the 
     100. Attraction D: Roller Coaster – 98 visitors
 
     100. Attraction E: Swings – 109 visitor
-        <style type="text/css">
-            .te  {border-collapse:collapse;border-spacing:0;background-color:#fddbc7;border:4px dotted #ee7733;}
-            .te td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-            .te th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:none;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-            .te .te-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
-            .te .te-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
-        </style>
-        <table class="te" style="width:75%;margin:0 auto;">
-            <tr>
-            <th class="te-88im" style="width:15%;"><img src="../../img/Enrichment_orange.png"/></th>
-            <th class="te-88nc" style="width:65%;"><b>Enrichment or Extension:<br>
-            <i>Use of Optional Additional Attraction Cards for Larger Dataset</i></b><br> 
-            Five additional attraction cards have been provided for your convenience in the Carnival Cards document (<a href="../MSDS_Curriculum/2_MSDS_LMRs/MSDS_LMR_Unit_1/LMR_U1_L15_A">LMR_U1_L15_A</a>). <ul>
-            <li>They may be used to discuss how extreme values affect the mean differently depending on the size of the dataset.</li></ul>
-            </th>
-            </tr>
-        </table>
+    <style type="text/css">
+        .te  {border-collapse:collapse;border-spacing:0;background-color:#fddbc7;border:4px dotted #ee7733;}
+        .te td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
+        .te th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:none;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
+        .te .te-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
+        .te .te-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
+    </style>
+    <table class="te" style="width:85%;margin:0 auto;">
+        <tr>
+        <th class="te-88im" style="width:15%;"><img src="../../img/Enrichment_orange.png"/></th>
+        <th class="te-88nc" style="width:65%;"><b>ENRICHMENT or EXTENSION:<br>
+        <i>Use of Optional Additional Attraction Cards for Larger Dataset</i></b><br> 
+        Five additional attraction cards have been provided for your convenience in the Carnival Cards document (<a href="../MSDS_Curriculum/2_MSDS_LMRs/MSDS_LMR_Unit_1/LMR_U1_L15_A">LMR_U1_L15_A</a>). <ul>
+        <li>They may be used to discuss how extreme values affect the mean differently depending on the size of the dataset.</li></ul>
+        </th>
+        </tr>
+    </table>
 
 6. Ask the seated students to discuss their observations about the 5 values. Lead the discussion with the following questions:
 
@@ -120,19 +120,19 @@ Students will recognize how extreme values can disproportionately influence the 
     100. Calculate the median number of visitors for the 5 attractions.
 
         100. Demonstrate how to cross off, or remove, observations from both ends until only the middle value is left.
-            <center><img src="../../img/u1_l15_10bi.png" style="width:13vw;height:auto;" alt="remove observations to middle"/></center>
+            <center><img src="../../img/u1_l15_10bi.png" style="width:12vw;height:auto;" alt="remove observations to middle"/></center>
 
         100. With an odd number of observations, there is only one value left in the middle. This left-over value is the median.
-            <center><img src="../../img/u1_l15_10bii.png" style="width:16vw;height:auto;" alt="median value"/></center>
+            <center><img src="../../img/u1_l15_10bii.png" style="width:15vw;height:auto;" alt="median value"/></center>
 
-            <style type="text/css">
+        <style type="text/css">
             .ta  {border-collapse:collapse;border-spacing:0;background-color:#cceeff;border-style:dotted;}
             .ta td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
             .ta th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
             .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
             .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
             </style>
-            <table class="ta" style="width:75%;margin:0 auto;">
+            <table class="ta" style="width:85%;margin:0 auto;">
             <tr>
             <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
             </th>
@@ -193,14 +193,14 @@ Students will recognize how extreme values can disproportionately influence the 
     100. Partner A’s task is to calculate the MAD for the dataset with all 5 carnival attractions, including the Hot Air Balloon.
 
     100. Partner B’s task is to calculate the MAD for the dataset of 4 carnival attractions that excludes the Hot Air Balloon.
-        <style type="text/css">
+    <style type="text/css">
         .ts  {border-collapse:collapse;border-spacing:0;background-color:#fff2cc;border:4px dotted #e59b24;}
         .ts td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .ts th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:none;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .ts .ts-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
         .ts .ts-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
         </style>
-        <table class="ts" style="width:75%;margin:0 auto;">
+        <table class="ts" style="width:85%;margin:0 auto;">
         <tr>
         <th class="ts-88im" style="width:15%;"><img src="../../img/Strategy_yellow.png"/></th>
         <th class="ts-88nc" style="width:65%;"><b>STRATEGY:<br>
