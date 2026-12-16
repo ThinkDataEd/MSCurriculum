@@ -104,7 +104,7 @@ Students will be able to define the mean as a “fair share” value by redistri
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
@@ -194,25 +194,24 @@ Students will be able to define the mean as a “fair share” value by redistri
         100. The Data (Wait times in minutes): **15, 45, 20, 35, 50, 25, 40, 15, 30, 45**
 
         100. Your Mission: Find and interpret the mean wait time for the Virtual Reality Simulator. <span style="color:grey">***Answer: Mean = 32. During a typical five-hour period, people can expect to wait an average of 32 minutes for the Virtual Reality Simulator.***</span>
-            <style type="text/css">
-            .ta  {border-collapse:collapse;border-spacing:0;background-color:#cceeff;border-style:dotted;}
-            .ta td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-            .ta th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-            .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
-            .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
-            </style>
-            <table class="ta" style="width:75%;margin:0 auto;">
-            <tr>
-            <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
-            </th>
-            <th class="ta-88nc" style="width:65%;"><b>ADDITIONAL SUPPORT:<br>
-            <i>Pre-Printed Calculation Grids for Diverse Learners</i></b><br> 
-            Provide a handout with empty boxes for Sum, Number of Observations, and Mean to guide students through the work. <br> 
-
-            <b><i>Peer Checks for Diverse Learners</b></i><br> 
-            Allow students to work in pairs to check each other's work.</th>
-            </tr>
-            </table>
+    <style type="text/css">
+    .ta  {border-collapse:collapse;border-spacing:0;background-color:#cceeff;border-style:dotted;}
+    .ta td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
+    .ta th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
+    .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
+    .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
+    </style>
+    <table class="ta" style="width:85%;margin:0 auto;">
+    <tr>
+    <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
+    </th>
+    <th class="ta-88nc" style="width:65%;"><b>ADDITIONAL SUPPORT:<br>
+    <i>Pre-Printed Calculation Grids for Diverse Learners</i></b><br> 
+    Provide a handout with empty boxes for Sum, Number of Observations, and Mean to guide students through the work. <br> 
+    <b><i>Peer Checks for Diverse Learners</b></i><br> 
+    Allow students to work in pairs to check each other's work.</th>
+    </tr>
+    </table>
 
     <b><i><span style="font-size: 18px";>Part 3: Exploring Means in CODAP</span></b></i>
 
@@ -245,7 +244,7 @@ Students will be able to define the mean as a “fair share” value by redistri
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
