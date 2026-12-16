@@ -117,14 +117,14 @@ Students will be able to calculate the Mean Absolute Deviation (MAD) to quantify
     100. Ask the class: How far is each person from the mean? How can we quantify that?
 
         100. Introduce the term **deviation**. Allow students to share their ideas for what this word means.
-            <style type="text/css">
+        <style type="text/css">
             .ta  {border-collapse:collapse;border-spacing:0;background-color:#cceeff;border-style:dotted;}
             .ta td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
             .ta th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
             .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
             .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
             </style>
-            <table class="ta" style="width:75%;margin:0 auto;">
+            <table class="ta" style="width:85%;margin:0 auto;">
             <tr>
             <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
             </th>
@@ -137,7 +137,7 @@ Students will be able to calculate the Mean Absolute Deviation (MAD) to quantify
             <li>change</li>
             <li>distance</i></li></th>
             </tr>
-            </table>
+        </table>
 
         100. Explain that, in data science, **deviation** measures the distance, or difference, between an individual data point and a reference value/anchor point (usually the mean).
 
@@ -185,23 +185,23 @@ Students will be able to calculate the Mean Absolute Deviation (MAD) to quantify
         100. Positive values are also called **absolute values**.
 
         100. Therefore, each piece of string represents the **absolute deviation** from the mean value.
-            <style type="text/css">
+        <style type="text/css">
             .te  {border-collapse:collapse;border-spacing:0;background-color:#fddbc7;border:4px dotted #ee7733;}
             .te td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
             .te th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:none;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
             .te .te-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
             .te .te-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
             </style>
-            <table class="te" style="width:75%;margin:0 auto;">
+            <table class="te" style="width:85%;margin:0 auto;">
             <tr>
             <th class="te-88im" style="width:15%;"><img src="../../img/Enrichment_orange.png"/></th>
-            <th class="te-88nc" style="width:65%;"><b>Enrichment or Extension:<br>
+            <th class="te-88nc" style="width:65%;"><b>ENRICHMENT or EXTENSION:<br>
             <i>Additional Discussion About Deviations (Amy)</i></b><br> 
             Let students explore the relationship between the lengths of the strings below the mean and above the mean. What do they notice about the TOTAL length of the pink strings versus the blue strings? <ul>
             <li>TAKEAWAY: The sum of deviations on teh left equals the sum of deviations on the right (total length of pink strings = total length of blue strings)</li></ul>
             <center><img src="../../img/u1_l14_06f_ee.png" style="width:30vw;height:auto;"alt="Amy Deviations"/></center></th>
             </tr>
-            </table>
+        </table>
 
     100. Remind students that we are trying to create a measurement to represent the spread of a distribution. 
         100. If we want to find the typical deviation from the mean, what might we want to do with all of our string lengths?
@@ -244,10 +244,10 @@ Students will be able to calculate the Mean Absolute Deviation (MAD) to quantify
             .te .te-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
             .te .te-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
             </style>
-            <table class="te" style="width:75%;margin:0 auto;">
+            <table class="te" style="width:85%;margin:0 auto;">
             <tr>
             <th class="te-88im" style="width:15%;"><img src="../../img/Enrichment_orange.png"/></th>
-            <th class="te-88nc" style="width:65%;"><b>Enrichment or Extension:<br>
+            <th class="te-88nc" style="width:65%;"><b>ENRICHMENT or EXTENSION:<br>
             <i>Additional Discussion About Deviations (Shōta)</i></b><br> 
             Let students explore the relationship between the lengths of the strings below the mean and above the mean. What do they notice about the TOTAL length of the pink strings versus the blue strings? <ul>
             <li>TAKEAWAY: The sum of deviations on teh left equals the sum of deviations on the right (total length of pink strings = total length of blue strings)</li></ul>
@@ -297,7 +297,7 @@ Students will be able to calculate the Mean Absolute Deviation (MAD) to quantify
         100. ***<u>Inside the Box</u>***: The dots that fall inside the shaded blue rectangle represent the suspects with GPAs that are similar to the average of 3.543. 
 
         100. ***<u>Outside the Box</u>***: The dots that fall outside the shaded blue rectangle represent suspects whose GPAs are not similar to the mean of 3.543. They vary significantly from the rest of the data.
-        <style type="text/css">
+    <style type="text/css">
         .te  {border-collapse:collapse;border-spacing:0;background-color:#fddbc7;border:4px dotted #ee7733;}
         .te td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
         .te th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:none;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
@@ -307,7 +307,7 @@ Students will be able to calculate the Mean Absolute Deviation (MAD) to quantify
         <table class="te" style="width:85%;margin:0 auto;">
         <tr>
         <th class="te-88im" style="width:15%;"><img src="../../img/Enrichment_orange.png"/></th>
-        <th class="te-88nc" style="width:65%;"><b>Enrichment or Extension:<br>
+        <th class="te-88nc" style="width:65%;"><b>ENRICHMENT or EXTENSION:<br>
         <i>Calculating MAD with Formulas in CODAP</i></b><br> 
         Advanced students can add columns and formulas to calculate the MAD directly. <br>
         <b>STEP 1</b> <ul> 
@@ -337,7 +337,7 @@ Students will be able to calculate the Mean Absolute Deviation (MAD) to quantify
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
