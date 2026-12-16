@@ -91,7 +91,7 @@ n/a
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
@@ -113,7 +113,7 @@ n/a
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
@@ -245,7 +245,7 @@ n/a
     .ta .ta-88im{font-weight:inherit;border-color:inherit;text-align:center;vertical-align:center;padding:10px 10px;border-style:none;}
     .ta .ta-88nc{font-weight:inherit;border-color:inherit;text-align:left;vertical-align:top;padding:10px 10px;font-size:13px; border-style:none;}
     </style>
-    <table class="ta" style="width:75%;margin:0 auto;">
+    <table class="ta" style="width:85%;margin:0 auto;">
     <tr>
     <th class="ta-88im" style="width:15%;"><img src="../../img/Add_Support_blue.png"/>
     </th>
